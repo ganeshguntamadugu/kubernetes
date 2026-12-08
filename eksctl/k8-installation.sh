@@ -55,6 +55,13 @@ curl -sS https://webinstall.dev/k9s | bash
 
 #------------------------------------------------------------------------------------------------------
 
+# kubens
+git clone https://github.com/ahmetb/kubectx /opt/kubectx
+ln -s /opt/kubectx/kubectx /usr/local/bin/kubectx
+ln -s /opt/kubectx/kubens /usr/local/bin/kubens
+
+#------------------------------------------------------------------------------------------------------
+
 # Apache Benchmark
 sudo dnf install -y httpd-tools
 
