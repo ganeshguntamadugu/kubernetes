@@ -74,5 +74,5 @@ subjects:
   apiGroup: rbac.authorization.k8s.io
 roleRef:
   kind: ClusterRole
-  name: manager-cr
+  name: expense-manager-cr
   apiGroup: rbac.authorization.k8s.io
